@@ -5,7 +5,7 @@ FROM quay.io/argoproj/argocd:v3.6.6@sha256:f9e5538c04b2939ba54b4b880af4eeefd5cd8
 ARG TARGETARCH
 
 # renovate: datasource=github-releases depName=mikefarah/yq
-ARG YQ_VERSION="v4.54.3"
+ARG YQ_VERSION="v4.55.1"
 # renovate: datasource=github-releases depName=getsops/sops
 ARG SOPS_VERSION="3.13.3"
 # renovate: datasource=github-releases depName=helmfile/vals
