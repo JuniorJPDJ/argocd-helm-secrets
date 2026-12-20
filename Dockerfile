@@ -9,7 +9,7 @@ ARG YQ_VERSION="v4.55.1"
 # renovate: datasource=github-releases depName=getsops/sops
 ARG SOPS_VERSION="3.13.3"
 # renovate: datasource=github-releases depName=helmfile/vals
-ARG VALS_VERSION="0.53.0"
+ARG VALS_VERSION="0.54.0"
 # renovate: datasource=github-releases depName=jkroepke/helm-secrets
 ARG HELM_SECRETS_VERSION="v4.7.12"
 # renovate: datasource=github-releases depName=aslafy-z/helm-git
